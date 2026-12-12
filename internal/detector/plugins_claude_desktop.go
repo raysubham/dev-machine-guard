@@ -43,7 +43,7 @@ type claudeDesktopPluginList struct {
 }
 
 // claudeDesktopRoot is the folder that also holds claude_desktop_config.json.
-// Claude Desktop is not available on Linux.
+// The Claude Desktop beta for Linux is not scanned.
 func (s *pluginScan) claudeDesktopRoot() string {
 	switch s.goos {
 	case model.PlatformDarwin:
